@@ -37,24 +37,24 @@ export default function Home() {
             <Link href="/services/sales" className="block group">
               <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🔧</div>
-                <h3 className="text-2xl font-semibold mb-3 text-white">Activities</h3>
-                <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Comprehensive sales and maintenance services across Electric Tools, Pneumatic Tools, Measuring Instruments, Hydraulic Equipment &amp; more.</p>
+                <h3 className="text-2xl font-bold mb-3 text-white">Activities</h3>
+                <p className="text-gray-200 font-medium group-hover:text-white transition-colors leading-relaxed">Comprehensive sales and maintenance services across Electric Tools, Pneumatic Tools, Measuring Instruments, Hydraulic Equipment &amp; more.</p>
               </div>
             </Link>
 
             <Link href="/services/manufacture" className="block group">
               <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🏭</div>
-                <h3 className="text-2xl font-semibold mb-3 text-white">Manufacturing</h3>
-                <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Precision manufacturing facilities with dedicated workshop departments and top-tier quality control processes.</p>
+                <h3 className="text-2xl font-bold mb-3 text-white">Manufacturing</h3>
+                <p className="text-gray-200 font-medium group-hover:text-white transition-colors leading-relaxed">Precision manufacturing facilities with dedicated workshop departments and top-tier quality control processes.</p>
               </div>
             </Link>
 
             <Link href="/brands" className="block group">
               <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🏆</div>
-                <h3 className="text-2xl font-semibold mb-3 text-white">Authorised Brands</h3>
-                <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Authorized distributor for the world's leading industrial brands. Genuine products, expert support, total trust.</p>
+                <h3 className="text-2xl font-bold mb-3 text-white">Authorised Brands</h3>
+                <p className="text-gray-200 font-medium group-hover:text-white transition-colors leading-relaxed">Authorized distributor for the world's leading industrial brands. Genuine products, expert support, total trust.</p>
               </div>
             </Link>
           </div>
