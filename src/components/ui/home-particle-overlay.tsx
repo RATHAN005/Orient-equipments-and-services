@@ -161,6 +161,7 @@ export default function HomeParticleOverlay() {
         zIndex: 11,
         opacity,
         transition: "opacity 0.8s ease",
+        filter: "blur(2px)",
       }}
     />
   );
