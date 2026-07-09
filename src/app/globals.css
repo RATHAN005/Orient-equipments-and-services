@@ -35,9 +35,9 @@ html, body {
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(80px);
-  -webkit-backdrop-filter: blur(80px);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(120px);
+  -webkit-backdrop-filter: blur(120px);
 }
 
 ::-webkit-scrollbar {

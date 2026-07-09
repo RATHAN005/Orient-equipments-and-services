@@ -68,7 +68,7 @@ function MilestoneCard({
       initial="hidden"
       animate={inView ? "visible" : "hidden"}
       variants={cardVariants}
-      className={`group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-8 transition-colors duration-500 hover:border-white/25 hover:bg-white/10 ${className}`}
+      className={`group relative overflow-hidden rounded-2xl border border-white/10 glass-card p-8 transition-colors duration-500 hover:border-white/25 hover:bg-white/10 ${className}`}
     >
       <span
         aria-hidden
@@ -145,7 +145,7 @@ export default function LegacySection() {
           ].map((stat) => (
             <div
               key={stat.label}
-              className="rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm px-6 py-5 text-center"
+              className="rounded-xl border border-white/10 glass-card px-6 py-5 text-center"
             >
               <div className="text-2xl md:text-3xl font-extrabold text-white">{stat.value}</div>
               <div className="text-xs uppercase tracking-widest text-gray-500 mt-1">{stat.label}</div>

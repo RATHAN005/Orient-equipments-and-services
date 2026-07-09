@@ -163,7 +163,7 @@ export default function BrandsSection() {
           {marqueeBrands.map((brand, idx) => (
             <div 
               key={`brand-${idx}`} 
-              className="mx-8 flex items-center justify-center min-w-[200px] h-24 rounded-xl bg-white/5 border border-white/10 px-8 grayscale hover:grayscale-0 transition-all duration-500 hover:bg-white/10 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)] cursor-pointer"
+              className="mx-8 flex items-center justify-center min-w-[200px] h-24 rounded-xl glass-card border border-white/10 px-8 grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.1)] cursor-pointer"
             >
               <span className="text-xl font-bold text-gray-300 group-hover:text-white">{brand.name}</span>
             </div>
