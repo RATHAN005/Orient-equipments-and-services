@@ -35,7 +35,7 @@ export default function Home() {
           {/* 3 Core pillars */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-24 text-left">
             <Link href="/services/sales" className="block group">
-              <div className="h-full p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
+              <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🔧</div>
                 <h3 className="text-2xl font-semibold mb-3 text-white">Activities</h3>
                 <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Comprehensive sales and maintenance services across Electric Tools, Pneumatic Tools, Measuring Instruments, Hydraulic Equipment &amp; more.</p>
@@ -43,7 +43,7 @@ export default function Home() {
             </Link>
 
             <Link href="/services/manufacture" className="block group">
-              <div className="h-full p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
+              <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🏭</div>
                 <h3 className="text-2xl font-semibold mb-3 text-white">Manufacturing</h3>
                 <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Precision manufacturing facilities with dedicated workshop departments and top-tier quality control processes.</p>
@@ -51,7 +51,7 @@ export default function Home() {
             </Link>
 
             <Link href="/brands" className="block group">
-              <div className="h-full p-8 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
+              <div className="h-full p-8 rounded-2xl glass-card border border-white/10 transition-all duration-300 group-hover:bg-white/10 group-hover:border-white/30 group-hover:-translate-y-2 group-hover:shadow-[0_10px_30px_rgba(255,255,255,0.1)]">
                 <div className="text-3xl mb-4">🏆</div>
                 <h3 className="text-2xl font-semibold mb-3 text-white">Authorised Brands</h3>
                 <p className="text-gray-400 group-hover:text-gray-200 transition-colors leading-relaxed">Authorized distributor for the world's leading industrial brands. Genuine products, expert support, total trust.</p>
@@ -67,7 +67,7 @@ export default function Home() {
               { number: "100+", label: "Work Facilities" },
               { number: "50+", label: "Awards Won" },
             ].map((stat) => (
-              <div key={stat.label} className="p-6 rounded-2xl bg-white/5 border border-white/10">
+              <div key={stat.label} className="p-6 rounded-2xl glass-card border border-white/10">
                 <div className="text-4xl font-extrabold text-white mb-2">{stat.number}</div>
                 <div className="text-sm text-gray-400 uppercase tracking-widest">{stat.label}</div>
               </div>
@@ -75,7 +75,7 @@ export default function Home() {
           </div>
 
           {/* NABL Badge */}
-          <div className="mt-12 p-8 rounded-2xl bg-gradient-to-r from-blue-900/20 to-purple-900/20 border border-blue-500/20 flex flex-col md:flex-row items-center gap-6">
+          <div className="mt-12 p-8 rounded-2xl glass-card bg-gradient-to-r from-blue-900/20 to-purple-900/20 border border-blue-500/20 flex flex-col md:flex-row items-center gap-6">
             <div className="w-16 h-16 rounded-full bg-blue-500/10 border border-blue-400/30 flex items-center justify-center text-3xl flex-shrink-0">🔬</div>
             <div>
               <h3 className="text-xl font-bold text-white mb-1">NABL Accredited Laboratory</h3>
@@ -84,7 +84,7 @@ export default function Home() {
           </div>
 
           {/* Customers */}
-          <div className="mt-12 p-8 rounded-2xl bg-white/5 border border-white/10">
+          <div className="mt-12 p-8 rounded-2xl glass-card border border-white/10">
             <h3 className="text-2xl font-bold text-white mb-4">Our Customers</h3>
             <p className="text-gray-400 leading-relaxed mb-4">We thank our <strong className="text-white">1500+ dedicated customers</strong> who placed their trust in us. Our customers span across industries including:</p>
             <div className="flex flex-wrap gap-2">
