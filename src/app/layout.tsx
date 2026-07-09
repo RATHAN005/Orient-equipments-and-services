@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import ConditionalParticle from "@/components/ui/conditional-particle";
+import LoadingScreen from "@/components/ui/loading-screen";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,6 +20,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.className} antialiased`}>
       <body className="bg-transparent text-white">
+        {/* Splash screen — hides content until fully loaded */}
+        <LoadingScreen />
         {/* Particle animation — shown on all pages except the homepage */}
         <ConditionalParticle />
 
