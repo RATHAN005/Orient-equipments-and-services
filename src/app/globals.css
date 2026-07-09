@@ -20,18 +20,14 @@ html, body {
   padding: 0;
 }
 
-/* Homepage content sections — heavy frosted black, fully obscures scroll canvas */
+/* Homepage content sections — solid black */
 .heritage-bg {
-  background-color: rgb(0 0 0 / 0.92);
-  backdrop-filter: blur(64px);
-  -webkit-backdrop-filter: blur(64px);
+  background-color: #000000;
 }
 
-/* Even darker — transitions into solid footer */
+/* Solid black */
 .pre-footer-bg {
-  background-color: rgb(0 0 0 / 0.97);
-  backdrop-filter: blur(80px);
-  -webkit-backdrop-filter: blur(80px);
+  background-color: #000000;
 }
 
 .footer-solid {
