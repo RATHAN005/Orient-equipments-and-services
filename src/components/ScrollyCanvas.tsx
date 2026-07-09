@@ -132,7 +132,7 @@ export default function ScrollyCanvas() {
         It stays at z-0, and subsequent sections with a solid background and z-20 
         will naturally scroll up and cover it when the user scrolls past 300vh.
       */}
-      <div className="fixed top-0 left-0 h-screen w-full overflow-hidden pointer-events-none" style={{ zIndex: 1 }}>
+      <div className="fixed top-0 left-0 h-screen w-full overflow-hidden z-0 pointer-events-none">
         {!isLoaded && (
           <div className="absolute inset-0 flex items-center justify-center text-white z-20">
             <div className="text-xl animate-pulse">Loading experience...</div>
