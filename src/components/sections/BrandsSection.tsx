@@ -69,7 +69,7 @@ function HeroBrandCard() {
       className="relative w-full max-w-3xl mx-auto rounded-3xl cursor-pointer group"
     >
       {/* Background animated glow */}
-      <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 opacity-70 blur-xl group-hover:opacity-100 transition duration-1000 animate-pulse" />
+      <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-slate-600 via-gray-400 to-slate-600 opacity-70 blur-xl group-hover:opacity-100 transition duration-1000 animate-pulse" />
       
       {/* Card Content */}
       <div className="relative h-full w-full glass-card rounded-3xl border border-white/20 p-10 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl overflow-hidden">
@@ -78,7 +78,7 @@ function HeroBrandCard() {
         <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] pointer-events-none" />
 
         <div className="z-10 text-center md:text-left flex-1" style={{ transform: "translateZ(50px)" }}>
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-500/10 border border-slate-500/30 text-slate-300 mb-6">
             <BadgeCheck size={18} />
             <span className="text-sm font-semibold uppercase tracking-wider">Authorized Main Distributor</span>
           </div>
