@@ -83,7 +83,7 @@ export default function ParticleCanvas() {
             (particles[a].x - particles[b].x) ** 2 +
             (particles[a].y - particles[b].y) ** 2;
 
-          const threshold = (canvas.width / 7) * (canvas.height / 7);
+          const threshold = (canvas!.width / 7) * (canvas!.height / 7);
           if (dist < threshold) {
             const opacity = 1 - dist / 20000;
             const nearMouse =

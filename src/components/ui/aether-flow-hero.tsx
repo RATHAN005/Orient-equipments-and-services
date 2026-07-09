@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, easeInOut } from 'framer-motion';
 import { ArrowRight, Zap } from 'lucide-react';
 
 // A utility function for class names
@@ -106,7 +106,7 @@ const AetherFlowHero = () => {
           if (distance < (canvas.width / 7) * (canvas.height / 7)) {
             const opacityValue = 1 - distance / 20000;
 
-            if (mouse.x !== null) {
+            if (mouse.x !== null && mouse.y !== null) {
               const dx = particles[a].x - mouse.x;
               const dy = particles[a].y - mouse.y;
               const distMouse = Math.sqrt(dx * dx + dy * dy);
@@ -166,7 +166,7 @@ const AetherFlowHero = () => {
     visible: (i: number) => ({
       opacity: 1,
       y: 0,
-      transition: { delay: i * 0.2 + 0.5, duration: 0.8, ease: 'easeInOut' },
+      transition: { delay: i * 0.2 + 0.5, duration: 0.8, ease: easeInOut },
     }),
   };
 
