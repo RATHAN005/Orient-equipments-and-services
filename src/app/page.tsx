@@ -5,11 +5,14 @@ import BrandsSection from "@/components/sections/BrandsSection";
 import SolutionsSection from "@/components/sections/SolutionsSection";
 import CaseStudiesSection from "@/components/sections/CaseStudiesSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import HomeParticleOverlay from "@/components/ui/home-particle-overlay";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Home() {
   return (
     <main className="w-full">
+      {/* Particle overlay — fades in after hero scroll, overlays sections below */}
+      <HomeParticleOverlay />
       {/* 1. The Scrollytelling Hero Section */}
       <ScrollyCanvas />
 
